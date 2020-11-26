@@ -1,0 +1,1 @@
+![](https://github.com/ViktorJager/Conveyor-Belt-System/blob/master/resources/raw%20img%20dump/IMG_20200522_203757.jpg?raw=true)
